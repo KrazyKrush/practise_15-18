@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Технологии | Крестин Кирилл</title>
+    <meta name="description" content="Стек технологий и навыки фронтенд-разработки">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images\HM 1.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+    <header class="header" role="banner">
+        <!-- Навигация (current page: technologies.html) -->
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">...</a>
+                <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">Обо мне</a></li>
+                        <li class="nav__item"><a href="projects.html" class="nav__link">Проекты</a></li>
+                        <li class="nav__item"><a href="technologies.html" class="nav__link" aria-current="page">Технологии</a></li>
+                        <li class="nav__item"><a href="accessibility.html" class="nav__link">Доступность</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main" role="main">
+        <section class="section" aria-labelledby="tech-title">
+            <div class="container">
+                <header class="section__header">
+                    <h1 id="tech-title" class="section__title">Технологии и навыки</h1>
+                    <p class="section__subtitle">Современный стек фронтенд-разработки с акцентом на доступность</p>
+                </header>
+
+                <div class="technologies">
+                    <div class="tech-category">
+                        <h2 class="tech-category__title">Основные технологии</h2>
+                        <ul class="tech-list">
+                            <li class="tech-item">
+                                <span class="tech-item__name">HTML5</span>
+                                <span class="tech-item__level">Эксперт</span>
+                                <span class="tech-item__desc">Семантическая разметка, доступность</span>
+                            </li>
+                            <li class="tech-item">
+                                <span class="tech-item__name">CSS3</span>
+                                <span class="tech-item__level">Эксперт</span>
+                                <span class="tech-item__desc">Grid, Flexbox, Custom Properties</span>
+                            </li>
+                            <li class="tech-item">
+                                <span class="tech-item__name">JavaScript</span>
+                                <span class="tech-item__level">Продвинутый</span>
+                                <span class="tech-item__desc">ES6+, DOM, Accessibility API</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-category">
+                        <h2 class="tech-category__title">Доступность (A11y)</h2>
+                        <ul class="tech-list">
+                            <li class="tech-item">
+                                <span class="tech-item__name">WCAG 2.1/2.2</span>
+                                <span class="tech-item__level">Эксперт</span>
+                                <span class="tech-item__desc">Руководства по доступности</span>
+                            </li>
+                            <li class="tech-item">
+                                <span class="tech-item__name">ARIA</span>
+                                <span class="tech-item__level">Продвинутый</span>
+                                <span class="tech-item__desc">Атрибуты, live regions</span>
+                            </li>
+                            <li class="tech-item">
+                                <span class="tech-item__name">Screen Readers</span>
+                                <span class="tech-item__level">Продвинутый</span>
+                                <span class="tech-item__desc">NVDA, JAWS, VoiceOver</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-category">
+                        <h2 class="tech-category__title">Адаптивный дизайн</h2>
+                        <ul class="tech-list">
+                            <li class="tech-item">
+                                <span class="tech-item__name">Container Queries</span>
+                                <span class="tech-item__level">Эксперт</span>
+                                <span class="tech-item__desc">Адаптация к контейнеру</span>
+                            </li>
+                            <li class="tech-item">
+                                <span class="tech-item__name">Responsive Images</span>
+                                <span class="tech-item__level">Эксперт</span>
+                                <span class="tech-item__desc">Picture, srcset, sizes</span>
+                            </li>
+                            <li class="tech-item">
+                                <span class="tech-item__name">Modern CSS</span>
+                                <span class="tech-item__level">Эксперт</span>
+                                <span class="tech-item__desc">clamp(), min(), max()</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="tech-table" aria-label="Таблица уровней владения технологиями">
+                        <caption class="visually-hidden">Уровни владения технологиями фронтенд-разработки</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Технология</th>
+                                <th scope="col">Уровень</th>
+                                <th scope="col">Опыт</th>
+                                <th scope="col">Использование в проектах</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>HTML5 & Semantics</td>
+                                <td><span class="tech-badge tech-badge--expert">Эксперт</span></td>
+                                <td>3+ года</td>
+                                <td>Все проекты</td>
+                            </tr>
+                            <tr>
+                                <td>CSS Grid & Flexbox</td>
+                                <td><span class="tech-badge tech-badge--expert">Эксперт</span></td>
+                                <td>3 года</td>
+                                <td>Адаптивные макеты</td>
+                            </tr>
+                            <tr>
+                                <td>JavaScript ES6+</td>
+                                <td><span class="tech-badge tech-badge--advanced">Продвинутый</span></td>
+                                <td>2 года</td>
+                                <td>Интерактивные элементы</td>
+                            </tr>
+                            <tr>
+                                <td>Accessibility (A11y)</td>
+                                <td><span class="tech-badge tech-badge--expert">Эксперт</span></td>
+                                <td>2 года</td>
+                                <td>Все проекты</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2025 Крестин Кирилл, группа ЭФБО-05-24</p>
+            <p>Для скачивания PDF используйте кнопку 📄 в левом нижнем углу</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="theme-pdf.js"></script>
+</body>
+</html>

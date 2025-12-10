@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Доступность | Крестин Кирилл</title>
+    <meta name="description" content="Принципы доступности (A11y) в веб-разработке">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images\HM 1.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+    <header class="header" role="banner">
+        <!-- Навигация (current page: accessibility.html) -->
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">...</a>
+                <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">Обо мне</a></li>
+                        <li class="nav__item"><a href="projects.html" class="nav__link">Проекты</a></li>
+                        <li class="nav__item"><a href="technologies.html" class="nav__link">Технологии</a></li>
+                        <li class="nav__item"><a href="accessibility.html" class="nav__link" aria-current="page">Доступность</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main" role="main">
+        <section class="section" aria-labelledby="a11y-title">
+            <div class="container">
+                <header class="section__header">
+                    <h1 id="a11y-title" class="section__title">Доступность (A11y)</h1>
+                    <p class="section__subtitle">Создание инклюзивных веб-интерфейсов для всех пользователей</p>
+                </header>
+
+                <div class="a11y-content">
+                    <div class="a11y-principles">
+                        <h2>Основные принципы доступности</h2>
+                        <ul class="list list--checked">
+                            <li><strong>Воспринимаемость</strong> — информация должна быть представлена в доступной для восприятия форме</li>
+                            <li><strong>Управляемость</strong> — интерфейс должен быть управляем с клавиатуры и других устройств ввода</li>
+                            <li><strong>Понятность</strong> — информация и управление интерфейсом должны быть понятными</li>
+                            <li><strong>Надёжность</strong> — контент должен быть интерпретируемым различными пользовательскими агентами</li>
+                        </ul>
+                    </div>
+
+                    <div class="a11y-examples">
+                        <h2>Примеры реализации</h2>
+                        
+                        <div class="example">
+                            <h3>Семантическая разметка</h3>
+                            <pre><code>&lt;nav aria-label="Основная навигация"&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="/" aria-current="page"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/nav&gt;</code></pre>
+                        </div>
+
+                        <div class="example">
+                            <h3>Атрибуты ARIA</h3>
+                            <pre><code>&lt;button 
+    aria-expanded="false"
+    aria-controls="menu-content"
+    aria-label="Открыть меню"&gt;
+    Меню
+&lt;/button&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="a11y-checklist">
+                        <h2>Чеклист доступности</h2>
+                        <form class="checklist-form" aria-labelledby="checklist-title">
+                            <h3 id="checklist-title">Проверка вашего сайта</h3>
+                            
+                            <fieldset>
+                                <legend>Семантика и структура</legend>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="semantic-html" checked>
+                                    <span>Используется семантический HTML5</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="headings" checked>
+                                    <span>Правильная иерархия заголовков (h1-h6)</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="landmarks" checked>
+                                    <span>Используются ARIA landmark roles</span>
+                                </label>
+                            </fieldset>
+
+                            <fieldset>
+                                <legend>Клавиатурная навигация</legend>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="keyboard-focus" checked>
+                                    <span>Все интерактивные элементы доступны с клавиатуры</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="focus-indicator">
+                                    <span>Видимый индикатор фокуса</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="skip-link">
+                                    <span>Есть skip link для пропуска навигации</span>
+                                </label>
+                            </fieldset>
+
+                            <button type="submit" class="button button--primary">Проверить доступность</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2025 Крестин Кирилл, группа ЭФБО-05-24</p>
+            <p>Для скачивания PDF используйте кнопку 📄 в левом нижнем углу</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="theme-pdf.js"></script>
+</body>
+</html>

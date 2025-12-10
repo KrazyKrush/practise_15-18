@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты | Крестин Кирилл</title>
+    <meta name="description" content="Контактная информация студента Крестина Кирилла">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images\HM 1.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+    <header class="header" role="banner">
+        <!-- Навигация (current page: contacts.html) -->
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">...</a>
+                <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">Обо мне</a></li>
+                        <li class="nav__item"><a href="projects.html" class="nav__link">Проекты</a></li>
+                        <li class="nav__item"><a href="technologies.html" class="nav__link">Технологии</a></li>
+                        <li class="nav__item"><a href="accessibility.html" class="nav__link">Доступность</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link" aria-current="page">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main" role="main">
+        <section class="section" aria-labelledby="contacts-title">
+            <div class="container">
+                <header class="section__header">
+                    <h1 id="contacts-title" class="section__title">Контакты</h1>
+                    <p class="section__subtitle">Свяжитесь со мной для сотрудничества или вопросов</p>
+                </header>
+
+                <div class="contacts-content">
+                    <div class="contact-info">
+                        <h2>Контактная информация</h2>
+                        <ul class="contact-list">
+                            <li class="contact-item">
+                                <span class="contact-icon">👤</span>
+                                <div>
+                                    <strong>Крестин Кирилл</strong>
+                                    <p>Студент группы ЭФБО-05-24</p>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon">🎓</span>
+                                <div>
+                                    <strong>Учебное заведение</strong>
+                                    <p>2025 год обучения</p>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <div>
+                                    <strong>Email</strong>
+                                    <p>krestin.kirill@example.com</p>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <div>
+                                    <strong>Телефон</strong>
+                                    <p>+7 (XXX) XXX-XX-XX</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h2>Форма обратной связи</h2>
+                        <form class="contact-form" id="contact-form" aria-labelledby="form-title">
+                            <div class="form-group">
+                                <label for="name">Имя <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" required 
+                                       aria-required="true"
+                                       placeholder="Введите ваше имя">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required
+                                       aria-required="true"
+                                       placeholder="example@mail.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Тема</label>
+                                <select id="subject" name="subject">
+                                    <option value="">Выберите тему</option>
+                                    <option value="project">Сотрудничество по проекту</option>
+                                    <option value="question">Вопрос по доступности</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Сообщение <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="5" required
+                                          aria-required="true"
+                                          placeholder="Ваше сообщение..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox">
+                                    <input type="checkbox" name="agreement" required>
+                                    <span>Я согласен на обработку персональных данных</span>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="button button--primary">Отправить сообщение</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="schedule-table" aria-label="Расписание доступности для связи">
+                        <caption>Расписание доступности для связи</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">День недели</th>
+                                <th scope="col">Время</th>
+                                <th scope="col">Доступность</th>
+                                <th scope="col">Предпочтительный способ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Понедельник - Пятница</td>
+                                <td>10:00 - 18:00</td>
+                                <td><span class="availability available">Доступен</span></td>
+                                <td>Email, Мессенджеры</td>
+                            </tr>
+                            <tr>
+                                <td>Суббота</td>
+                                <td>12:00 - 16:00</td>
+                                <td><span class="availability limited">Ограниченно</span></td>
+                                <td>Email</td>
+                            </tr>
+                            <tr>
+                                <td>Воскресенье</td>
+                                <td>Недоступен</td>
+                                <td><span class="availability unavailable">Недоступен</span></td>
+                                <td>Email (ответ в понедельник)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2025 Крестин Кирилл, группа ЭФБО-05-24</p>
+            <p>Для скачивания PDF используйте кнопку 📄 в левом нижнем углу</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="theme-pdf.js"></script>
+</body>
+</html>

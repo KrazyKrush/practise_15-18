@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Обо мне | Крестин Кирилл</title>
+    <meta name="description" content="Информация о студенте Крестине Кирилле, группе ЭФБО-05-24">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images\HM 1.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+    <header class="header" role="banner">
+        <!-- Навигация аналогична index.html -->
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🎓</span>
+                    <span class="logo__text">
+                        <strong>Крестин Кирилл</strong>
+                        <span class="logo__subtext">ЭФБО-05-24 | 2025</span>
+                    </span>
+                </a>
+                <button class="nav-toggle" aria-label="Открыть меню">
+                    <span class="nav-toggle__icon"></span>
+                </button>
+                <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link" aria-current="page">Обо мне</a></li>
+                        <li class="nav__item"><a href="projects.html" class="nav__link">Проекты</a></li>
+                        <li class="nav__item"><a href="technologies.html" class="nav__link">Технологии</a></li>
+                        <li class="nav__item"><a href="accessibility.html" class="nav__link">Доступность</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main" role="main">
+        <section class="section" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section__header">
+                    <h1 id="about-title" class="section__title">Обо мне</h1>
+                    <p class="section__subtitle">Студент группы ЭФБО-05-24, 2025 год</p>
+                </header>
+
+                <div class="about__content">
+                    <div class="about__text">
+                        <p>Я студент группы <strong>ЭФБО-05-24</strong>, специализируюсь на фронтенд-разработке с упором на создание доступных и инклюзивных веб-интерфейсов.</p>
+                        
+                        <h2 class="about__subtitle">Мое образование</h2>
+                        <ul class="list">
+                            <li><strong>Группа:</strong> ЭФБО-05-24</li>
+                            <li><strong>Год обучения:</strong> 2025</li>
+                            <li><strong>Специализация:</strong> Фронтенд-разработка</li>
+                            <li><strong>Фокус:</strong> Веб-доступность (A11y)</li>
+                        </ul>
+
+                        <h2 class="about__subtitle">Мои принципы разработки:</h2>
+                        <ul class="list list--checked">
+                            <li><strong>Доступность (A11y)</strong> — интерфейсы для всех пользователей</li>
+                            <li><strong>Адаптивность</strong> — корректное отображение на любых устройствах</li>
+                            <li><strong>Производительность</strong> — быстрая загрузка и отзывчивость</li>
+                            <li><strong>Семантичность</strong> — чистая и понятная разметка</li>
+                            <li><strong>Современные стандарты</strong> — использование актуальных технологий</li>
+                        </ul>
+                    </div>
+
+                    <aside class="about__stats" aria-label="Статистика навыков">
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat__value">100%</span>
+                                <span class="stat__label">Доступность</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__value">95%</span>
+                                <span class="stat__label">Lighthouse</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__value">20+</span>
+                                <span class="stat__label">Проектов</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat__value">2025</span>
+                                <span class="stat__label">Год обучения</span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2025 Крестин Кирилл, группа ЭФБО-05-24</p>
+            <p>Для скачивания PDF используйте кнопку 📄 в левом нижнем углу</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="theme-pdf.js"></script>
+</body>
+</html>

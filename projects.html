@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Проекты | Крестин Кирилл</title>
+    <meta name="description" content="Портфолио проектов студента Крестина Кирилла">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images\HM 1.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+    <header class="header" role="banner">
+        <!-- Навигация (аналогично about.html, current page: projects.html) -->
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo">...</a>
+                <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">Обо мне</a></li>
+                        <li class="nav__item"><a href="projects.html" class="nav__link" aria-current="page">Проекты</a></li>
+                        <li class="nav__item"><a href="technologies.html" class="nav__link">Технологии</a></li>
+                        <li class="nav__item"><a href="accessibility.html" class="nav__link">Доступность</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main" role="main">
+        <section class="section" aria-labelledby="projects-title">
+            <div class="container">
+                <header class="section__header">
+                    <h1 id="projects-title" class="section__title">Мои проекты</h1>
+                    <p class="section__subtitle">Демонстрация практических навыков адаптивной вёрстки</p>
+                </header>
+
+                <div class="projects-area" data-container>
+                    <div class="projects-grid">
+                        <!-- Проект 1 -->
+                        <article class="project-card">
+                            <div class="project-card__image">
+                                <img src="images/happy_birthday.jpg" alt="Скриншот проекта доступной навигации" width="400" height="300" loading="lazy">
+                            </div>
+                            <div class="project-card__content">
+                                <h2 class="project-card__title">Доступная навигация</h2>
+                                <p class="project-card__description">Реализация полностью доступного навигационного меню с поддержкой клавиатуры и скринридеров.</p>
+                                <ul class="project-card__tags" aria-label="Технологии проекта">
+                                    <li class="tag">HTML5</li>
+                                    <li class="tag">CSS3</li>
+                                    <li class="tag">ARIA</li>
+                                    <li class="tag">JavaScript</li>
+                                </ul>
+                                <a href="#" class="button button--small" aria-label="Подробнее о проекте доступной навигации">Подробнее</a>
+                            </div>
+                        </article>
+
+                        <!-- Проект 2 -->
+                        <article class="project-card">
+                            <div class="project-card__image">
+                                <img src="images/happy_birthday.jpg" alt="Адаптивная галерея изображений" width="400" height="300" loading="lazy">
+                            </div>
+                            <div class="project-card__content">
+                                <h2 class="project-card__title">Адаптивная галерея</h2>
+                                <p class="project-card__description">Галерея с использованием контейнерных запросов, picture element и lazy loading.</p>
+                                <ul class="project-card__tags" aria-label="Технологии проекта">
+                                    <li class="tag">Container Queries</li>
+                                    <li class="tag">Picture</li>
+                                    <li class="tag">WebP/AVIF</li>
+                                    <li class="tag">Lazy Load</li>
+                                </ul>
+                                <a href="#" class="button button--small" aria-label="Подробнее об адаптивной галерее">Подробнее</a>
+                            </div>
+                        </article>
+
+                        <!-- Проект 3 -->
+                        <article class="project-card">
+                            <div class="project-card__image">
+                                <img src="images/happy_birthday.jpg" alt="Форма с валидацией доступности" width="400" height="300" loading="lazy">
+                            </div>
+                            <div class="project-card__content">
+                                <h2 class="project-card__title">Доступная форма</h2>
+                                <p class="project-card__description">Форма обратной связи с полной доступностью, валидацией и кастомными элементами.</p>
+                                <ul class="project-card__tags" aria-label="Технологии проекта">
+                                    <li class="tag">WCAG 2.1</li>
+                                    <li class="tag">Form Validation</li>
+                                    <li class="tag">ARIA Live</li>
+                                    <li class="tag">Focus Management</li>
+                                </ul>
+                                <a href="#" class="button button--small" aria-label="Подробнее о доступной форме">Подробнее</a>
+                            </div>
+                        </article>
+
+                        <!-- Проект 4 -->
+                        <article class="project-card">
+                            <div class="project-card__image">
+                                <img src="images/happy_birthday.jpg" alt="Инструмент аудита доступности" width="400" height="300" loading="lazy">
+                            </div>
+                            <div class="project-card__content">
+                                <h2 class="project-card__title">A11y Аудит</h2>
+                                <p class="project-card__description">Инструмент для проверки доступности веб-страниц с детальными отчётами.</p>
+                                <ul class="project-card__tags" aria-label="Технологии проекта">
+                                    <li class="tag">Lighthouse API</li>
+                                    <li class="tag">Axe-core</li>
+                                    <li class="tag">Reporting</li>
+                                    <li class="tag">Visualization</li>
+                                </ul>
+                                <a href="#" class="button button--small" aria-label="Подробнее об инструменте аудита">Подробнее</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2025 Крестин Кирилл, группа ЭФБО-05-24</p>
+            <p>Для скачивания PDF используйте кнопку 📄 в левом нижнем углу</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="theme-pdf.js"></script>
+</body>
+</html>

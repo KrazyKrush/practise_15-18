@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Главная | Крестин Кирилл | ЭФБО-05-24 | 2025</title>
+    <meta name="description" content="Сайт-портфолио студента Крестина Кирилла, группа ЭФБО-05-24, 2025 год.">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preload" href="images/happy_birthday.jpg" as="image" type="image/avif">
+    <link rel="icon" href="images\HM 1.ico">
+</head>
+<body>
+    <!-- Skip link -->
+    <a href="#main-content" class="skip-link">Перейти к содержимому</a>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="header__content">
+                <a href="index.html" class="logo" aria-label="Главная страница">
+                    <span class="logo__icon" aria-hidden="true">🎓</span>
+                    <span class="logo__text">
+                        <strong>Крестин Кирилл</strong>
+                        <span class="logo__subtext">ЭФБО-05-24 | 2025</span>
+                    </span>
+                </a>
+
+                <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+                    <span class="nav-toggle__icon"></span>
+                </button>
+
+                <nav class="nav" id="main-nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link" aria-current="page">Главная</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">Обо мне</a></li>
+                        <li class="nav__item"><a href="projects.html" class="nav__link">Проекты</a></li>
+                        <li class="nav__item"><a href="technologies.html" class="nav__link">Технологии</a></li>
+                        <li class="nav__item"><a href="accessibility.html" class="nav__link">Доступность</a></li>
+                        <li class="nav__item"><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main" role="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h1 id="hero-title" class="hero__title">
+                            <span class="hero__title-line">Крестин Кирилл</span>
+                            <span class="hero__title-line">Студент ЭФБО-05-24</span>
+                        </h1>
+                        <p class="hero__description">
+                            Фронтенд-разработка с фокусом на доступность и адаптивность. 
+                            2025 год обучения.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="projects.html" class="button button--primary">Мои проекты</a>
+                            <a href="contacts.html" class="button button--secondary">Связаться</a>
+                        </div>
+                    </div>
+
+                    <div class="hero__image">
+                        <figure class="hero__figure">
+                            <picture>
+                                <source type="image/avif" srcset="images/happy_birthday.avif 150w, images/happy_birthday copy.avif 200w" sizes="(max-width: 768px) 150px, 200px">
+                                <source type="image/webp" srcset="images/happy_birthday.webp 150w, images/happy_birthday copy.webp 200w" sizes="(max-width: 768px) 150px, 200px">
+                                <img class="hero__photo" src="images/happy_birthday.jpg" srcset="images/happy_birthday copy.jpg 150w, images/happy_birthday.jpg 200w" sizes="(max-width: 768px) 150px, 200px" width="200" height="200" alt="Портрет Крестина Кирилла" loading="eager" decoding="async">
+                            </picture>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="quick-links-title">
+            <div class="container">
+                <h2 id="quick-links-title" class="section__title">Быстрый доступ</h2>
+                <div class="quick-links">
+                    <a href="about.html" class="quick-link">
+                        <span class="quick-link__icon">👤</span>
+                        <span class="quick-link__title">Обо мне</span>
+                        <span class="quick-link__desc">Образование и навыки</span>
+                    </a>
+                    <a href="technologies.html" class="quick-link">
+                        <span class="quick-link__icon">💻</span>
+                        <span class="quick-link__title">Технологии</span>
+                        <span class="quick-link__desc">Стек технологий</span>
+                    </a>
+                    <a href="accessibility.html" class="quick-link">
+                        <span class="quick-link__icon">♿</span>
+                        <span class="quick-link__title">Доступность</span>
+                        <span class="quick-link__desc">Принципы A11y</span>
+                    </a>
+                    <a href="contacts.html" class="quick-link">
+                        <span class="quick-link__icon">📞</span>
+                        <span class="quick-link__title">Контакты</span>
+                        <span class="quick-link__desc">Свяжитесь со мной</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+        <!-- Футер -->
+        <!-- Футер -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>© 2025 Крестин Кирилл, группа ЭФБО-05-24</p>
+            <p>Для скачивания PDF используйте кнопку 📄 в левом нижнем углу</p>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="script.js"></script>
+    <script src="theme-pdf.js"></script>
+</body>
+</html>
