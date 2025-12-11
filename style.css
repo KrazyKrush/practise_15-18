@@ -49,34 +49,34 @@
     --color-primary-dark: #2563eb;
     --color-secondary: #8b5cf6;
 }
-
-/* Автоопределение системной темы */
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme]) {
-        --color-text: #f9fafb;
-        --color-text-light: #d1d5db;
-        --color-background: #111827;
-        --color-surface: #1f2937;
-        --color-border: #374151;
-        --color-primary: #3b82f6;
-        --color-primary-dark: #2563eb;
-        --color-secondary: #8b5cf6;
-    }
+:root[data-theme="light"] {
+    --color-primary: #6BB9D4;
+    --color-primary-dark: #A4D8E1;
+    --color-secondary: #3A8EBA;
+    --color-text: #1f2937;
+    --color-text-light: #1f5b8d;
+    --color-background: #ffffff;
+    --color-surface: #0d3a5b;
+    --color-border: #e5e7eb;
+    --color-success: #0d3a5b;
+    --color-warning: #02090e;
+    --color-error: #072134;
 }
+
 /* ===== ТЕМЫ ===== */
 :root {
     /* Светлая тема по умолчанию */
-    --color-primary: #2563eb;
-    --color-primary-dark: #1d4ed8;
-    --color-secondary: #7c3aed;
-    --color-text: #1f2937;
-    --color-text-light: #6b7280;
+    --color-primary: #030708;
+    --color-primary-dark: #A4D8E1;
+    --color-secondary: #133e56;
+    --color-text: #18202b;
+    --color-text-light: #091117;
     --color-background: #ffffff;
-    --color-surface: #f9fafb;
+    --color-surface: #4198d7;
     --color-border: #e5e7eb;
-    --color-success: #10b981;
-    --color-warning: #f59e0b;
-    --color-error: #ef4444;
+    --color-success: #0d3a5b;
+    --color-warning: #02090e;
+    --color-error: #072134;
 }
 
 /* Темная тема при атрибуте data-theme="dark" */
@@ -91,19 +91,6 @@
     --color-secondary: #8b5cf6;
 }
 
-/* Автоопределение темной темы системы */
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme]) {
-        --color-text: #f9fafb;
-        --color-text-light: #d1d5db;
-        --color-background: #111827;
-        --color-surface: #1f2937;
-        --color-border: #374151;
-        --color-primary: #3b82f6;
-        --color-primary-dark: #2563eb;
-        --color-secondary: #8b5cf6;
-    }
-}
 
 /* ===== КНОПКИ УПРАВЛЕНИЯ ===== */
 .theme-toggle,
